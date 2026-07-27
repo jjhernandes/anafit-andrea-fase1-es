@@ -80,6 +80,11 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-s
 .note-box{background:var(--accent-dim);border-left:2px solid var(--accent);border-radius:0 10px 10px 0;padding:1.125rem 1.375rem;font-size:.85rem;color:var(--text-2);line-height:1.75;margin-top:1.5rem;}
 .note-box strong{color:var(--text);}
 
+.check-list{display:flex;flex-direction:column;gap:.75rem;margin-top:1.75rem;}
+.check-item{display:flex;align-items:flex-start;gap:.875rem;font-size:.875rem;color:var(--text-2);font-weight:300;line-height:1.65;}
+.check-mark{width:18px;height:18px;border-radius:50%;background:var(--check);border:1px solid var(--check-bdr);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:.2rem;font-size:.6rem;color:var(--accent);}
+.check-item strong{color:var(--text);font-weight:500;}
+
 .closing{padding:3.5rem 0 2rem;text-align:center;border-top:1px solid var(--divider);}
 .closing p{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.15rem;color:var(--text);max-width:48ch;margin:0 auto 1rem;line-height:1.6;}
 .closing .sign{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-3);font-family:'SF Mono',monospace;}
@@ -122,41 +127,41 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-s
 
       <div class="grp-label">Preparación</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Gato-Camello</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Rotaciones de Cadera 90/90</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Puente de Glúteos con Peso Corporal</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Peso Muerto Rumano con Peso Corporal</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Zancadas Laterales</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Cat-Cow</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">90/90 Hip Rotations</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Bodyweight Glute Bridge</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Bodyweight RDL</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Lateral Lunges</span><span class="ex-sets"></span></div>
       </div>
 
       <div class="grp-label">Potencia</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Sentadilla con Salto (Mancuerna)</span><span class="ex-sets">3 × 5</span></div>
+        <div class="ex-row"><span class="ex-name">DB Jump Squat</span><span class="ex-sets">3 × 5</span></div>
       </div>
 
       <div class="grp-label">Levantamiento Principal</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Peso Muerto Rumano</span><span class="ex-sets">4 × 6-8 · Tempo 3-1-1 · RIR 2</span></div>
+        <div class="ex-row"><span class="ex-name">Romanian Deadlift</span><span class="ex-sets">4 × 6-8 · Tempo 3-1-1 · RIR 2</span></div>
       </div>
 
       <div class="grp-label">Levantamiento Secundario</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Sentadilla Búlgara</span><span class="ex-sets">3 × 8/lado</span></div>
+        <div class="ex-row"><span class="ex-name">Bulgarian Split Squat</span><span class="ex-sets">3 × 8/lado</span></div>
       </div>
 
       <div class="grp-label">Accesorio</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Puente de Glúteos con Mancuerna</span><span class="ex-sets">4 × 8-10</span></div>
+        <div class="ex-row"><span class="ex-name">DB Glute Bridge</span><span class="ex-sets">4 × 8-10</span></div>
       </div>
 
       <div class="grp-label">Final</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Puente de Rana (Frog Pumps)</span><span class="ex-sets">3 × 20-25</span></div>
+        <div class="ex-row"><span class="ex-name">Frog Pumps</span><span class="ex-sets">3 × 20-25</span></div>
       </div>
 
       <div class="grp-label">Core</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Dead Bug + Sostén Frontal</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Dead Bug + Front Hold</span><span class="ex-sets"></span></div>
       </div>
     </div>
 
@@ -168,43 +173,43 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-s
 
       <div class="grp-label">Preparación</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Gato-Camello</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Enhebrar la Aguja</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Flexión Escapular</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Elevación en Y (boca abajo)</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Cat-Cow</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Thread the Needle</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Scapular Push-Up</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Prone Y Raise</span><span class="ex-sets"></span></div>
       </div>
 
       <div class="grp-label">Potencia</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Push Press con Mancuerna</span><span class="ex-sets">3 × 5</span></div>
+        <div class="ex-row"><span class="ex-name">DB Push Press</span><span class="ex-sets">3 × 5</span></div>
       </div>
 
       <div class="grp-label">Levantamiento Principal</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Remo con Mancuerna a Un Brazo</span><span class="ex-sets">4 × 8-10</span></div>
+        <div class="ex-row"><span class="ex-name">Single Arm DB Row</span><span class="ex-sets">4 × 8-10</span></div>
       </div>
 
       <div class="grp-label">Levantamiento Secundario</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Remo Inclinado</span><span class="ex-sets">3 × 10</span></div>
+        <div class="ex-row"><span class="ex-name">Bent Over Row</span><span class="ex-sets">3 × 10</span></div>
       </div>
 
       <div class="grp-label">Accesorio</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Press de Hombro con Mancuerna</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Elevación Lateral</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Vuelo Posterior</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">DB Shoulder Press</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Lateral Raise</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Rear Delt Fly</span><span class="ex-sets"></span></div>
       </div>
 
       <div class="grp-label">Brazos</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Curl Martillo</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Extensión de Tríceps sobre la Cabeza</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Hammer Curl</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">OH Triceps Extension</span><span class="ex-sets"></span></div>
       </div>
 
       <div class="grp-label">Core</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Plancha Lateral + Bird Dog</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Side Plank + Bird Dog</span><span class="ex-sets"></span></div>
       </div>
     </div>
 
@@ -216,37 +221,37 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-s
 
       <div class="grp-label">Preparación</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Movilidad de Tobillo</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">El Mejor Estiramiento del Mundo</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Sentadilla con Tempo</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Sentadilla Cosaca</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Sentadilla en Pared</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Ankle Rocks</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">World's Greatest Stretch</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Tempo Squat</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Cossack Squat</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Wall Sit</span><span class="ex-sets"></span></div>
       </div>
 
       <div class="grp-label">Potencia</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Sentadilla con Salto (Mancuerna)</span><span class="ex-sets">3 × 5</span></div>
+        <div class="ex-row"><span class="ex-name">DB Jump Squat</span><span class="ex-sets">3 × 5</span></div>
       </div>
 
       <div class="grp-label">Levantamiento Principal</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Sentadilla Goblet</span><span class="ex-sets">4 × 8</span></div>
+        <div class="ex-row"><span class="ex-name">Goblet Squat</span><span class="ex-sets">4 × 8</span></div>
       </div>
 
       <div class="grp-label">Levantamiento Secundario</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Sentadilla Búlgara (Pie Delantero Elevado)</span><span class="ex-sets">3 × 8/lado</span></div>
+        <div class="ex-row"><span class="ex-name">Front Foot Elevated Split Squat</span><span class="ex-sets">3 × 8/lado</span></div>
       </div>
 
       <div class="grp-label">Accesorio</div>
       <div class="ex-list">
         <div class="ex-row"><span class="ex-name">Step-Up</span><span class="ex-sets">3 × 10/lado</span></div>
-        <div class="ex-row"><span class="ex-name">Elevación de Talones de Pie</span><span class="ex-sets">4 × 15-20</span></div>
+        <div class="ex-row"><span class="ex-name">Standing Calf Raise</span><span class="ex-sets">4 × 15-20</span></div>
       </div>
 
       <div class="grp-label">Core</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Plancha Lateral + Alcance de Equilibrio a Una Pierna</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Side Plank + Single Leg Balance Reach</span><span class="ex-sets"></span></div>
       </div>
     </div>
 
@@ -258,37 +263,37 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-s
 
       <div class="grp-label">Preparación</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Gato-Camello</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Enhebrar la Aguja</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Deslizamiento en Pared</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">CARs de Hombro</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Cat-Cow</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Thread the Needle</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Wall Slides</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Shoulder CARs</span><span class="ex-sets"></span></div>
       </div>
 
       <div class="grp-label">Potencia</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Push Press con Mancuerna</span><span class="ex-sets">3 × 5</span></div>
+        <div class="ex-row"><span class="ex-name">DB Push Press</span><span class="ex-sets">3 × 5</span></div>
       </div>
 
       <div class="grp-label">Levantamiento Principal</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Press de Hombro de Pie con Mancuerna</span><span class="ex-sets">4 × 8</span></div>
+        <div class="ex-row"><span class="ex-name">Standing DB Shoulder Press</span><span class="ex-sets">4 × 8</span></div>
       </div>
 
       <div class="grp-label">Levantamiento Secundario</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Vuelo Posterior con Soporte en Pecho</span><span class="ex-sets">3 × 10-12</span></div>
+        <div class="ex-row"><span class="ex-name">Chest Supported Rear Delt Fly</span><span class="ex-sets">3 × 10-12</span></div>
       </div>
 
       <div class="grp-label">Accesorio</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Elevación Lateral Inclinada</span><span class="ex-sets">3 × 12-15</span></div>
-        <div class="ex-row"><span class="ex-name">Remo con Mancuerna Inclinado</span><span class="ex-sets">3 × 10</span></div>
+        <div class="ex-row"><span class="ex-name">Leaning Lateral Raise</span><span class="ex-sets">3 × 12-15</span></div>
+        <div class="ex-row"><span class="ex-name">Incline DB Row</span><span class="ex-sets">3 × 10</span></div>
       </div>
 
       <div class="grp-label">Brazos</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Curl Martillo</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Extensión de Tríceps sobre la Cabeza</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Hammer Curl</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">OH Triceps Extension</span><span class="ex-sets"></span></div>
       </div>
 
       <div class="grp-label">Core</div>
@@ -305,41 +310,41 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-s
 
       <div class="grp-label">Preparación</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Sostén de Puente de Glúteos</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Movilidad de Cadera</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Zancada Reversa con Peso Corporal</span><span class="ex-sets"></span></div>
-        <div class="ex-row"><span class="ex-name">Hip Airplane</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Glute Bridge Hold</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Hip Mobility</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Bodyweight Reverse Lunge</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Hip Airplanes</span><span class="ex-sets"></span></div>
       </div>
 
       <div class="grp-label">Potencia</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Swing con Mancuerna</span><span class="ex-sets">3 × 8</span></div>
+        <div class="ex-row"><span class="ex-name">DB Swing</span><span class="ex-sets">3 × 8</span></div>
       </div>
 
       <div class="grp-label">Levantamiento Principal</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Puente de Glúteos / Hip Thrust con Mancuerna</span><span class="ex-sets">4 × 10</span></div>
+        <div class="ex-row"><span class="ex-name">DB Glute Bridge / Hip Thrust</span><span class="ex-sets">4 × 10</span></div>
       </div>
 
       <div class="grp-label">Levantamiento Secundario</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Zancada Reversa Caminando (Sesgo de Glúteo)</span><span class="ex-sets">3 × 10/lado</span></div>
+        <div class="ex-row"><span class="ex-name">Walking Reverse Lunge (Glute Bias)</span><span class="ex-sets">3 × 10/lado</span></div>
       </div>
 
       <div class="grp-label">Accesorio</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Curl Femoral Deslizante</span><span class="ex-sets">3 × 10-12</span></div>
-        <div class="ex-row"><span class="ex-name">Abducción de Cadera Acostada de Lado</span><span class="ex-sets">3 × 15/lado</span></div>
+        <div class="ex-row"><span class="ex-name">Sliding Hamstring Curl</span><span class="ex-sets">3 × 10-12</span></div>
+        <div class="ex-row"><span class="ex-name">Side-Lying Hip Abduction</span><span class="ex-sets">3 × 15/lado</span></div>
       </div>
 
       <div class="grp-label">Cargada</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Suitcase Carry (Cargada de Maleta)</span><span class="ex-sets">3 × 30-40 m</span></div>
+        <div class="ex-row"><span class="ex-name">Suitcase Carry</span><span class="ex-sets">3 × 30-40 m</span></div>
       </div>
 
       <div class="grp-label">Core</div>
       <div class="ex-list">
-        <div class="ex-row"><span class="ex-name">Plancha Copenhague</span><span class="ex-sets"></span></div>
+        <div class="ex-row"><span class="ex-name">Copenhagen Plank</span><span class="ex-sets"></span></div>
       </div>
     </div>
 
@@ -348,8 +353,20 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-s
     </div>
   </div>
 
+  <div class="section">
+    <div class="section-eyebrow">Nutrición</div>
+    <div class="section-title">Tus Prioridades Este Mes</div>
+    <div class="section-sub">Objetivo: <strong>ganar masa muscular.</strong></div>
+    <div class="check-list">
+      <div class="check-item"><div class="check-mark">✓</div><span>Consume proteína en cada comida.</span></div>
+      <div class="check-item"><div class="check-mark">✓</div><span>No entrenes en ayunas.</span></div>
+      <div class="check-item"><div class="check-mark">✓</div><span>Come una fuente de carbohidratos antes y después de entrenar.</span></div>
+      <div class="check-item"><div class="check-mark">✓</div><span>Bebe al menos 2.5 L de agua al día.</span></div>
+    </div>
+  </div>
+
   <div class="closing">
-    <p>Cinco días, cinco razones diferentes para cada uno. Esta es la fuerza que se nota en todo lo demás.</p>
+    <p>Esta semana no persigas el cansancio; persigue una mejor técnica en cada repetición.</p>
     <div class="sign">— Ana</div>
   </div>
 
